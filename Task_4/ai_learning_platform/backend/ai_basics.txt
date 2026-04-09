@@ -1,0 +1,15 @@
+# Generative AI Fundamentals
+
+Generative AI refers to a category of artificial intelligence that can create new content, such as text, images, or audio, based on patterns learned from existing data.
+
+## Key Concepts
+1. Large Language Models (LLMs): Models like GPT-4 that understand and generate human-like text.
+2. Retrieval-Augmented Generation (RAG): A technique that enhances LLM responses by fetching relevant data from external sources.
+3. Embeddings: Numerical representations of text that capture semantic meaning.
+4. Vector Databases: Specialized databases (like FAISS or Chroma) optimized for storing and searching embeddings.
+
+## AI Learning Path
+- Level 1: Introduction to AI
+- Level 2: Python for AI
+- Level 3: Building RAG Systems
+- Level 4: Advanced Agents with LangGraph
